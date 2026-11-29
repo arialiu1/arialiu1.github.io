@@ -84,10 +84,11 @@
 
 <p class="cat" id="cat"></p>
 <script>
-  // Two different cats of the five at random on each visit: a small one at the top left, one at the bottom right.
+  // Two different cats at random on each visit: a small one at the top left, one at the bottom right.
   (function () {
-    var cats = [['loaf', 81, 41], ['long', 46, 73], ['headphones', 55, 62], ['box', 70, 47], ['sleeping', 76, 45]];
-    var i = Math.floor(Math.random() * 5), j = (i + 1 + Math.floor(Math.random() * 4)) % 5;
+    var cats = [['loaf', 81, 41], ['long', 46, 73], ['headphones', 55, 62], ['box', 70, 47], ['sleeping', 76, 45],
+                ['hi', 67, 43], ['laptop', 56, 52], ['coffee', 66, 44], ['book', 54, 54], ['gradcap', 56, 52], ['books', 65, 45], ['chart', 65, 44]];
+    var n = cats.length, i = Math.floor(Math.random() * n), j = (i + 1 + Math.floor(Math.random() * (n - 1))) % n;
     function put(id, c, s) {
       var img = new Image();
       img.src = 'cats/cat_' + c[0] + '.png'; img.width = Math.round(c[1] * s); img.height = Math.round(c[2] * s); img.alt = '';
