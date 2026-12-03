@@ -11,7 +11,7 @@ p { margin: 0 0 .9rem; }
 a { color: var(--link); text-decoration: none; }
 a:hover { text-decoration: underline; }
 ol, ul { padding-left: 1.4rem; margin: 0; }
-ul ul { margin-top: .3rem; }
+ul ul { margin-top: .3rem; font-size: .9rem; }
 ul ul li { margin: 0; }
 li { margin: 0 0 1.1rem; padding-left: .2rem; }
 .small { font-size: .9rem; color: var(--muted); }
