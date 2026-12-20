@@ -37,7 +37,4 @@ details[open] summary { margin-bottom: 1rem; }
 .small b a:hover { text-decoration-color: currentColor; }
 .cat { text-align: right; margin: 1rem 0 0; line-height: 0; }
 .cat img { height: auto; }
-@media (prefers-color-scheme: dark) { .cat img, .cat-top img { background: #f4f3ef; border-radius: 6px; padding: 4px 6px; } }
-.cat-top { position: relative; height: 0; margin: 0; line-height: 0; }
-.cat-top img { position: absolute; left: 0; bottom: .5rem; height: auto; }
-@media (max-width: 560px) { .cat-top { height: auto; margin: 0 0 .4rem; } .cat-top img { position: static; } }
+@media (prefers-color-scheme: dark) { .cat img { background: #f4f3ef; border-radius: 6px; padding: 4px 6px; } }
