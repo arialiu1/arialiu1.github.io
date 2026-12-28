@@ -89,19 +89,6 @@
   </ol>
 </details>
 
-<p class="cat" id="cat"></p>
-<script>
-  // One cat at random on each visit, at the bottom right. (Top-left cat dropped 2026-12-20.)
-  (function () {
-    var cats = [['loaf', 81, 41], ['long', 46, 73], ['headphones', 55, 62], ['box', 70, 47], ['sleeping', 76, 45],
-                ['hi', 67, 43], ['laptop', 56, 52], ['coffee', 66, 44], ['book', 54, 54], ['gradcap', 56, 52], ['books', 65, 45], ['chart', 65, 44]];
-    var c = cats[Math.floor(Math.random() * cats.length)];
-    var img = new Image();
-    img.src = 'cats/cat_' + c[0] + '.png'; img.width = c[1]; img.height = c[2]; img.alt = '';
-    document.getElementById('cat').appendChild(img);
-  })();
-</script>
-
 </main>
 </body>
 </html>
