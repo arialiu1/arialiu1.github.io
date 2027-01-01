@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where the Wealth Was Won | Aria Liu</title>
+<meta name="description" content="Where the Wealth Was Won, a working paper by Aria Liu, UCLA Anderson School of Management.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="favicon.png?v=2">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
+<!-- Google Analytics (property "arialiu"), same code as index.html -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X3K20Y1VHK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  // Anonymous visitor number per browser; "?me" marks Aria's own browsers, "?notme" undoes it.
+  var vid = '', me = location.protocol === 'file:';
+  try {
+    vid = localStorage.getItem('al_vid') || '';
+    if (!vid) { vid = Math.random().toString(36).slice(2, 8); localStorage.setItem('al_vid', vid); }
+    var q = location.search;
+    if (/[?&]me(=|&|$)/.test(q)) localStorage.setItem('al_me', '1');
+    if (/[?&]notme(=|&|$)/.test(q)) localStorage.removeItem('al_me');
+    if (localStorage.getItem('al_me') === '1') me = true;
+  } catch (e) {}
+  gtag('config', 'G-X3K20Y1VHK', { user_properties: { visitor_id: vid || 'none', is_aria: me ? 'yes' : 'no' } });
+</script>
+</head>
+<body>
+<main>
+
+<p class="small"><a href="./">&larr; Aria Liu</a></p>
+
+<!-- Date, abstract, keywords and JEL are copied from fcf_wealth.pdf: update them whenever that file is replaced. -->
+<h1 class="paper">Where the Wealth Was Won</h1>
+<p>Aria Liu<br>
+December 20, 2026<br>
+<a href="fcf_wealth.pdf" target="_blank" rel="noopener">Paper (PDF)</a></p>
+
+<h2>Abstract</h2>
+<p>Did the market anticipate the rise in cash flows to shareholders? Aggregate evidence suggests that much of this rise was unanticipated (Atkeson, Heathcote, and Perri, 2025a,b; Greenwald, Lettau, and Ludvigson, 2025). Yet valuation ratios predict earnings growth across firms (Boppart, Klenow, Laski, and Li, 2026). I investigate to what extent this growth predictability extends to the firms that drove the rise in cash flow and market value. Between 1989 and 2025, the free cash flow and market value of U.S. public nonfinancial firms both rose more than fourfold relative to nonfinancial corporate gross value added. The 100 firms with the largest cumulative real free cash flow over 2020&ndash;2025 accounted for 86% and 80% of these increases, respectively. Ex ante, these firms traded at lower valuations relative to their free cash flow, by more than most estimates of required returns can explain. A vector autoregression implies that their expected five-year earnings growth was 6.5 percentage points a year below the rest&rsquo;s, and 2.2 points below among profitable firms. Among firms of comparable size, analysts forecast nearly identical earnings growth. Ex post, the eventual top 100 firms&rsquo; earnings grew 5.4 percentage points a year faster than those of their comparable-size peers. A return decomposition indicates that 90% of the cumulative return difference between the top 100 firms and the rest was unexpected and driven by favorable cash-flow news. The firm-level evidence supports the aggregate finding that much of the rise in shareholder wealth came as a surprise to the market.</p>
+<p class="small">Keywords: free cash flow, factor shares, firm value, shareholder wealth, valuation ratios, firm growth.<br>
+JEL: G0, G12, G17.</p>
+
+</main>
+</body>
+</html>
